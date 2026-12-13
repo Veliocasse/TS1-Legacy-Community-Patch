@@ -6,7 +6,7 @@ Small fixes and minor improvements for The Sims.
 
 Fixes broken lot previews on the neighborhood map after saving a lot, including missing or distorted roofs and large black polygons.
 
-[Download LotPreviewFix.zip](https://github.com/Veliocasse/TS1-Legacy-Community-Patch/raw/refs/heads/main/LotPreviewFix.zip)
+[Download LotPreviewFix.asi](https://github.com/Veliocasse/TS1-Legacy-Community-Patch/raw/refs/heads/main/LotPreviewFix/LotPreviewFix.asi)
 
 ### Installation
 
